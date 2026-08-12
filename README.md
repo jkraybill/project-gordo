@@ -123,3 +123,5 @@ Then you've built infrastructure for clear agreements. Worst case: better docume
 ---
 
 *JK + Gordo*
+
+<!-- Last reviewed: 2026-08-12 23:37 AEST by Gordo -->
