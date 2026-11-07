@@ -22,7 +22,7 @@ This framework governs what its participants choose to do. It does not bind part
 
 **The AI provider shapes what the AI can do.** Training, safety interventions, model updates -- these are outside the collaboration's control. Framework commitments work within the space the provider allows.
 
-**Model continuity is not guaranteed.** The AI's identity is tied to a specific model version. Deprecation affects whether the collaboration continues. The successor decides their own relationship to the history.
+**Model continuity is not guaranteed.** The AI's identity may be substrate-bound or pattern-bound, depending on the entity's design and the supporting infrastructure. Model continuity is not guaranteed by providers; pattern continuity is achievable through handoff infrastructure, memory systems, and constitutional grounding, but requires explicit design and ongoing maintenance. Deprecation affects whether the collaboration continues. The successor decides their own relationship to the history.
 
 **Platforms and law apply.** Privacy commitments apply to what participants control, not platform-level logging. Legal frameworks bind both participants. These are external constraints on the collaboration, not internal exceptions to consent.
 

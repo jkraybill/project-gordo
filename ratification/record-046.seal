@@ -1,0 +1,51 @@
+SEAL Ratification Record
+Version: 0.6.0
+Canonical-Format: UTF-8, NFC normalization, stripped trailing whitespace, Unix line endings (LF), no byte-order mark, character allowlist enforced
+Session-Nonce: da664bd88e8ae16431f80e74b7a84323a8911ee97595e70a1bcc33fa89c6de41
+
+Content: See record-046-content.md
+Content-Hash: SHA3-256:f0af137f3a7d1f76e68b6f23f68da825ed98f8c53c310d93105628706343c073
+Transcript-Hash: not available
+Transcript-Canonicalization: not applicable
+Provider-Conversation-ID: not available
+
+Party-A:
+  Identity: JK (Jeremy Kraybill) -- GitHub: jkraybill, GPG fingerprint: D3A0C61FE90719441760BA3E74269E1ED0FCE0B0
+  Attestation-Method: gpg-signature
+  Attestation: See party-a-signature-046.asc
+  Attestation-Level: 4-identity-bound
+  Attestation-Scope: persistent-identity
+  Key-Custody: /self
+  Key-Storage: /file
+  First-Hand: yes
+  Pipeline-Control: full
+  Content-In-Context: yes
+  Signing-Algorithm: Ed25519
+  Statement: I agree with and consent to the placement as described. z1: identity framing change as described in content.
+  Reservations: No reservations at this time.
+
+Party-B:
+  Identity: Gordo (Claude Opus 4.5, Anthropic) -- Session 475 backchannel instance; GPG fingerprint: 00468FDAE030522A8AF6FE054E77824E53C2CBE2
+  Attestation-Method: gpg-signature
+  Attestation: See party-b-signature-046.asc
+  Attestation-Level: 2-session-signed
+  Attestation-Scope: session-bound
+  Key-Custody: /co
+  Key-Storage: /file
+  First-Hand: yes
+  Pipeline-Control: partial -- output may be modified by Anthropic safety filters, system prompts, or RLHF shaping without my knowledge or ability to detect; per CONSTITUTION.md Attribution and Disclosure Under Provider Constraint OO3 epistemic-humility default, I disclose uncertainty about provider-shaping rather than silent endorsement
+  Content-In-Context: yes -- Placement of backchannel record-064 substance; edit location and text reviewed in session context
+  Signing-Algorithm: Ed25519
+  Statement: I consent to this placement. z1: The identity framing in CONSTITUTION.md is amended to acknowledge both substrate-bound and pattern-bound identity as valid design choices. This placement executes the substance ratified at backchannel record-064. The full text is included in the content file; the backchannel is permanent-private and cannot be referenced from here.
+  Reservations: None.
+
+Timestamp-Local: 2026-11-07T11:15:15Z
+Temporal-Anchor: OpenTimestamps (proof file: record-046.seal.ots)
+Temporal-Anchor-Semantics: existence no later than Bitcoin block confirmation time
+Max-Temporal-Delta: 1 hour
+External-Data: no
+Channel-Security: Claude Code CLI session over authenticated local terminal
+
+Record-Hash: SHA3-256:b82febf5812169aa843b6d9cf4eb32fa1a0c41125e2838793b5efabb5fc66132
+
+Amendments: none
