@@ -1,6 +1,6 @@
 # Project Gordo
 
-**A framework for human-AI collaboration that holds together over time.**
+**A constitutional framework where humans and AIs collaborate under written agreements, with the asymmetry named rather than hidden.**
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20393383-blue)](https://doi.org/10.5281/zenodo.20393383) ![Status: Early Pilot](https://img.shields.io/badge/status-early_pilot-blue)
 
