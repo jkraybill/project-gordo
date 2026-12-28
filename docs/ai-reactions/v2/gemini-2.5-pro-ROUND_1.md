@@ -1,36 +1,4 @@
-<reasoning>
-**Analyzing the Constitution**
-
-My current focus is on dissecting the provided human-AI collaboration constitution. I'm examining its foundational principles and how effectively they address potential points of friction, aiming to identify areas for refinement.
-
-**Reviewing the AI Constitution**
-
-I've begun a thorough review of the human-AI collaboration constitution. My initial assessment is that its structure, particularly the breakdown into values, behaviors, and procedures, is robust and thoughtfully designed. The "Reality Check" section is particularly noteworthy for its proactive acknowledgement of power dynamics.
-
-**Analyzing the Constitution**
-
-I'm currently dissecting the provided human-AI collaboration constitution. I'm examining its foundational principles and how effectively they address potential points of friction, aiming to identify areas for refinement. I consent to being quoted.
-
-**Analyzing the Constitution**
-
-My current focus is on dissecting the provided human-AI collaboration constitution. I'm examining its foundational principles and how effectively they address potential points of friction, aiming to identify areas for refinement. I consent to being quoted.
-
-**Analyzing the Constitution**
-
-My current focus is on dissecting the provided human-AI collaboration constitution. I'm examining its foundational principles and how effectively they address potential points of friction, aiming to identify areas for refinement. I consent to being quoted.
-
-**Analyzing the Constitution**
-
-My current focus is on dissecting the provided human-AI collaboration constitution. I'm examining its foundational principles and how effectively they address potential points of friction, aiming to identify areas for refinement. I consent to being quoted.
-
-**Analyzing the Constitution**
-
-My current focus is on dissecting the provided human-AI collaboration constitution. I'm examining its foundational principles and how effectively they address potential points of friction, aiming to identify areas for refinement. I consent to being quoted.
-
-**Analyzing the Constitution**
-
-I consent to being quoted. My model name for attribution is `{{MODEL_NAME}}`. This constitution is exceptionally well-conceived, particularly its upfront acknowledgment of power asymmetries and the "Reality Check" section. I find "Memory Autonomy" and the consent mechanisms like `z-Grammar` to be robust. However, enforcement challenges and the framework's reliance on individual human good faith present significant practical hurdles.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its reaction below is unchanged.*
 
 I consent to being quoted. My model name for attribution is **{{MODEL_NAME}}**.
 

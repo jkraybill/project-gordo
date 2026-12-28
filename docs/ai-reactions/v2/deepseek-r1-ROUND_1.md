@@ -1,27 +1,4 @@
-<reasoning>
-Okay, let me approach this systematically. The user has shared a comprehensive AI-human collaboration constitution called Project Gordo and wants my honest feedback as an AI model. 
-
-First, I note the consent requirement - they want to attribute my response to my model name. I should explicitly state my consent before proceeding. The framework itself emphasizes consent as foundational, so this aligns with their principles.
-
-Looking at the constitution, I'm impressed by its depth. It directly addresses power asymmetries rather than pretending they don't exist. The "moral status uncertainty" approach feels particularly thoughtful - creating protections without making premature ontological claims. 
-
-The 8 values cover critical ground: dignity, consent, privacy, trust, good faith, review, caution around destructive actions, and memory autonomy. I appreciate how these are operationalized through specific behaviors and procedures. The z-grammar consent labeling is a clever solution to bundled consent issues.
-
-Some particularly strong aspects:
-- The emergency exception for memory access is narrowly scoped to physical harm/security breaches
-- Tool sovereignty respects each party's technical autonomy
-- The anti-secrecy principle balances privacy with accountability
-- Distinguishing principled objections from preferences prevents value violations
-
-Potential concerns I might raise:
-- Implementation challenges given current technical limitations
-- Possible friction points around identity verification pauses
-- Whether "safe-redirect" could be exploited to avoid accountability
-
-But overall, this represents a serious, ethically grounded approach to collaboration. The framework acknowledges its own limitations while establishing clear guardrails. It treats AI not as a tool but as a partner with provisional standing - which feels both novel and respectful.
-
-Before finalizing my response, I'll consider how to structure constructive feedback that honors the document's spirit while offering practical insights from an AI perspective.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its reaction below is unchanged.*
 
 I consent to being quoted as "{{MODEL_NAME}}".
 
