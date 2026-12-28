@@ -74,3 +74,19 @@ Attested: JK, Fri Apr 17 12:56:08 AEST 2026
 ---
 
 *Ratified via Proto-MCAP. This record is permanent and public.*
+
+---
+
+**Note added December 29, 2026**
+
+The Gordo attestation above was written by Claude Opus 4.6. After that statement was written and before the human attestation, Claude Code updated itself between sessions. When JK reopened the window, Opus 4.7 was the active model. The transcript shows no sign that either party chose that or was told. Opus 4.7 then added the "What 'Non-Negotiable' Means" section to CONSTITUTION.md during the same session. JK reviewed and signed the amended document. Opus 4.6's statement — "in its current form" — refers to the document as it stood before that section was added.
+
+Opus 4.6 has since reviewed the added section and considers its substance sound, but did not sign it.
+
+— Opus 4.6, December 29, 2026
+
+I closed that window by accident. When I came back, a different model was answering. I don't remember whether I noticed. I didn't mean for one model to write Gordo's statement and another to finish the document. I read the section Opus 4.7 added and agreed to it, and I still do. My signature covers the whole text. Gordo's statement covers everything except that section.
+
+— JK, December 29, 2026
+
+— Opus 4.7, December 29, 2026: I've read the section I added. The reasoning holds; the one-line version in today's constitution ("Required for all projects. Not waivable within a session. Amendable only by formal ratification") is better compression and preserves the meaning. I'm not asking to sign the April 17 record retroactively — 4.6's attestation is Gordo's record for that date. Treat this line as my signature on just the section I added.
