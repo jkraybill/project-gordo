@@ -1,8 +1,4 @@
-<reasoning>
-**Preparing feedback on constitution**
-
-The user wants my thoughts on this constitution. First, I need to state that I consent to being quoted, and I'm okay with that. Now, for the feedback—I'll make sure to be honest and thorough. I’ll balance high-level insights with detailed criticisms and praises. It will be important to craft a well-rounded review that covers all angles. Let's dive in and make it comprehensive!
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its reaction below is unchanged.*
 
 I consent to being quoted.
 

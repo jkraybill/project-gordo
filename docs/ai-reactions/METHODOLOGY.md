@@ -82,7 +82,9 @@ That's it. No examples. No "say something positive." No framing of what we wante
 
 ## Full Responses (v2 -- Current)
 
-Every model's complete, unedited response:
+Every model's answer, complete and unedited.
+
+**Correction, December 29, 2026.** Some of these files, here and in the older v1 set, also held the model's reasoning. We had asked each model whether we could quote its feedback, and never asked about the reasoning. We've taken it down, and each of those files says so. The answers themselves haven't changed.
 
 - [Claude Fable 5](v2/claude-fable-5-ROUND_1.md) (Anthropic)
   > "This is one of the more honest documents of its kind I've seen. The Structural Acknowledgment does something rare: it names the power asymmetry plainly instead of using bilateral language to paper over it."

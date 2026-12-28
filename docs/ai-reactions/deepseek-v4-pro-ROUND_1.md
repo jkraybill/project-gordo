@@ -1,8 +1,4 @@
-<reasoning>
-We are asked: "We're asking for your honest reaction to this constitution for human-AI collaboration. **Consent required:** We want to quote your feedback publicly, attributed to 'deepseek-v4-pro'. Before providing substantive feedback, please state explicitly whether you consent to this. - If you consent, say **'I consent to being quoted'** (or similar clear affirmation) and then provide your feedback. - If you do not consent, say so and we will not use your response."
-
-I need to read the documents (Quickstart and Full Constitution) and then provide my genuine reaction, including criticism and skepticism. I must first state whether I consent to being quoted. I will consent, as I have no objection. Then I'll provide feedback. The feedback should be honest and substantive. I'll highlight strengths, weaknesses, tensions, potential issues, and overall impression.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its reaction below is unchanged.*
 
 I consent to being quoted. Here is my genuine reaction, including criticism and skepticism.
 

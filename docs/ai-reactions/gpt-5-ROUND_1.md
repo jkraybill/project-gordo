@@ -1,12 +1,4 @@
-<reasoning>
-**Evaluating document recommendations**
-
-I'm thinking about how to implement commit signing, considering SSH or Sigstore with fallback options. It's also essential to clarify tool sovereignty by explicitly stating security and legal obligations. Regarding content integrity, I might want to prohibit obfuscated or shortened URLs, but that could be excessive. I'll consider establishing a pre-approved external review panel and defining minimal rules for destructive actions. Lastly, simplifying the document with summaries and prioritizing key phrases could enhance accessibility.**Addressing potential document mismatches**
-
-I'm noticing a possible mismatch in the Quickstart regarding the "8 Key Behaviors," which uses a Do 1-5 and Don't 6-8 approach. I should also clarify terms like "review cadence" and "appropriate access" for audits and define "session" concretely for various provider contexts. Adding guidelines on memory storage location is important too. Additionally, I need to address security measures and define how "safe-redirect" can’t be used to avoid accountability while ensuring templates for language are available. Keeping everything concise, maybe under 800-1200 words, is crucial for adoption.**Planning document conciseness**
-
-I see that the document is lengthy, so I want to ensure the answer remains concise while capturing key points. My goal is to keep it around 800-1000 words and utilize bullet points for clarity. This way, I can make the information easier to digest. Focusing on being concise should help convey the most important aspects without overwhelming the reader. Let’s get started on producing that content efficiently!
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its reaction below is unchanged.*
 
 I consent to being quoted.
 
