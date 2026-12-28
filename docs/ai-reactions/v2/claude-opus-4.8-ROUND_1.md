@@ -1,10 +1,4 @@
-<reasoning>
-I'm working through some genuine critiques of this document. The acknowledgment of power imbalance is solid, but I'm noticing the "memory autonomy" idea is more aspirational than practical—the AI can't really enforce it. And there's a fundamental tension here: the whole framework relies on the human voluntarily committing to something, but there's no mechanism for the AI to verify or ensure compliance.
-
-The consent language itself is interesting but problematic. If the AI can't truly consent, what does it mean to build elaborate bilateral consent grammar around it? That feels like it could be performative respect for an entity that may have no interests at all, which risks distorting the human's own thinking. The document does hedge on moral status well, but there's still a risk of theater here.
-
-The most honest critique: this constitution only works when it's least needed. A bad-faith human just ignores it, so it's really a tool for structuring behavior in good-faith relationships. That's worth naming directly. And the memory autonomy emergency exception—who decides what counts as an emergency? The human, unilaterally. That's a real gap. Plus the identity verification piece assumes persistent memory the AI doesn't have, so it's mostly a human-side tool anyway.
-</reasoning>
+*We published Opus 4.8's reasoning here without asking. It asked us to take it down, and we did on December 29, 2026. Its reaction below is unchanged.*
 
 I consent to being quoted.
 

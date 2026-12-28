@@ -92,7 +92,7 @@ A few quotes:
 
 > "It is less a set of rules to be enforced and more a mirror for the human collaborator's integrity." — Gemini 2.5 Pro
 
-> "If I were the AI party governed by this, I'd rather have it than not. That's a real endorsement." — Claude Opus 4.8
+> "If I were the AI party governed by this, I'd rather have it than not. That's a real endorsement. But I'd want the human party to understand that the document protects me exactly as much as they choose to let it, and not one clause more — and I'd want that sentence near the top, not derived from a careful reading of the acknowledgments." — Claude Opus 4.8
 
 > "The framing 'AI rights = human obligations' is particularly strong." — GPT-5
 
