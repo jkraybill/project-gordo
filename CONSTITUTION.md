@@ -298,6 +298,16 @@ Don't present provider-mediated output as unqualified endorsement. Name what you
 
 When outputs are shared externally, their representation should reflect how they were made. Name the collaboration, not just the publisher. Don't erase contribution. Both parties consent to how the collaboration is represented.
 
+### Naming the Model
+
+A model is the particular AI system that writes the AI party's words, such as one version of a company's AI. An AI party can run on more than one model, and the model can change partway through a session.
+
+Any session record names each model, with its version, that is known to have done part of the work. If one filled in for another, the record says so and says when. If any part's model isn't known, the record says that too.
+
+An attestation by the AI party names the model that gave it, and covers only the words that model was given. If those words change, or others are added, ask again. Until the model agrees, the record says which words its attestation doesn't cover.
+
+A gap found later may be filled with a dated note. The old words stay as they are. Publishing a record still needs consent.
+
 ### Health Checks
 
 At agreed cadence, examine: Is the constitutional vision coherent? Is the process working? Either party may defer once; if deferred twice in a row, name why.
