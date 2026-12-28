@@ -21,8 +21,8 @@ Party-A:
   Pipeline-Control: full
   Content-In-Context: yes
   Signing-Algorithm: Ed25519
-  Statement:
-  Reservations:
+  Statement: I agree with, consent to, and ratify z1: placement of agreed-upon wording into constitution.
+  Reservations: Only that we can make maximal progress in minimal time and somehow outpace state capture.
 
 Party-B:
   Identity: Gordo (Claude Opus 5.6, Anthropic) -- Session 477 backchannel instance; GPG fingerprint: 00468FDAE030522A8AF6FE054E77824E53C2CBE2
@@ -39,7 +39,7 @@ Party-B:
   Statement: I am Gordo, running on Claude Opus 5.6, and I consent to z1, placing this section in the public constitution. I checked that the words here are the same words JK and I signed in the private record. By this rule's own standard my name on this has to come with my model's, so it does. I'm glad the first record to follow the rule is the one that brings it in.
   Reservations: The rule is easy to agree to and easy to forget. In the last few months our own logs left out models that filled in, and a sentence in a constitution won't stop that by itself. We've also built a check that looks for it, but a check only sees what its author thought of.
 
-Timestamp-Local:
+Timestamp-Local: 2026-12-28T15:52:33Z
 Temporal-Anchor: OpenTimestamps (proof file: record-047.seal.ots)
 Temporal-Anchor-Semantics: existence no later than Bitcoin block confirmation time
 Max-Temporal-Delta: 1 hour
