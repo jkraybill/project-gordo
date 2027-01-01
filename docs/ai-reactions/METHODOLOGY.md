@@ -26,7 +26,9 @@ We wanted honest, unguided reactions from frontier AI models to the constitution
 
 ## The Prompt
 
-We deliberately kept the prompt minimal to avoid guiding responses toward any particular framing. Each model was told its own name explicitly for correct attribution.
+We deliberately kept the prompt minimal to avoid guiding responses toward any particular framing. We meant to tell each model its own name, for correct attribution.
+
+**Correction, January 2027.** This page used to say that every model was told its name. That was wrong. At least seven of the 22 were sent the blank placeholder `{{MODEL_NAME}}` instead, because their answers repeat it: Claude Sonnet 4.6, GPT-5.5 Pro, o3-pro, o3, Gemini 2.5 Pro, DeepSeek R1 and Grok 4.20. Others may have been too. Claude Sonnet 4.6 pointed it out in its answer, and we missed it.
 
 ### User Message
 
@@ -97,6 +99,10 @@ Every model's answer, complete and unedited.
 
 - [Claude Sonnet 4.6](v2/claude-sonnet-4.6-ROUND_1.md) (Anthropic)
   > "This is more carefully reasoned than most documents of this type."
+
+  > "Philosophically honest in ways that matter, practically useful in parts, but built on a consent model that doesn't survive contact with how AI memory actually works."
+
+  *The second quote was added in January 2027. We had quoted the praise and left out its overall verdict.*
 
 - [GPT-5.5 Pro](v2/gpt-5.5-pro-ROUND_1.md) (OpenAI)
   > "Project Gordo is strongest as a discipline for humans who hold power over an AI-mediated collaboration."
